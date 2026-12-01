@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "index-store-reader"
+version = "0.1.0"
+description = "Reads the Swift compiler's index store from Python, with no install, for linters and code analysis."
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Robert Walter" }]
+requires-python = ">=3.10"
+classifiers = [
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Repository = "https://github.com/Robertwlt03/index-store-reader"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["index_store_reader"]

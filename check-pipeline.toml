@@ -1,0 +1,19 @@
+# The checks of index-store-reader itself, with check-pipeline; CI runs the same ones.
+name = "index-store-reader"
+steps = [
+    "tests", "secrets", "security", "duplicates", "nesting", "guides", "files", "deadscripts",
+    "scripts", "english", "language", "commits",
+]
+
+[files]
+python_scripts = ["src/**/*.py", "Tests/*.py"]
+
+[scripts]
+head = "Start:"
+
+[language]
+terms = ["cls"]
+
+[commands.tests]
+title = "Unit tests (unittest)"
+command = ["python3", "-m", "unittest", "discover", "-s", "Tests"]

@@ -1,0 +1,4 @@
+# markdown-graphics settings: the name on banners and in their alt text.
+name = "index-store-reader"
+icon = "assets/icon.svg"
+footer_caption = "Free and open source by Robert Walter"
